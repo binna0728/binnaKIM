@@ -1,0 +1,45 @@
+    1  mkdir ~/work
+    2  ls
+    3  cd ~/work
+    4  ls
+    5  git config --global user.name "Bard K. Roh"
+    6  git config --global user.email "bardroh@weable.ai"
+    7  git config --global --list
+    8  ssh-keygen
+    9  ssh-keygen -t ed25519
+   10  ssh-keygen
+   11  ls ~/.ssh/
+   12  cat ~/.ssh/id_rsa
+   13  cat ~/.ssh/id_rsa.pub 
+   14  git clone git@github.com:weable-kosa/kosa-ict-genai-2025-2nd.git
+   15  ls
+   16  cd kosa-ict-genai-2025-2nd/
+   17  clear
+   18  ls
+   19  cd doc
+   20  ls
+   21  cd ..
+   22  ls
+   23  cd src
+   24  ls
+   25  cd exercise/
+   26  ls
+   27  cd bardroh/
+   28  clear
+   29  ls
+   30  clear
+   31  ls
+   32  cd day01/
+   33  LS
+   34  ls
+   35  cat test.txt 
+   36  vi test2.txt
+   37  ls
+   38  git add test2.txt 
+   39  git commit
+   40  git pull
+   41  git config pull.rebase false
+   42  git pull
+   43  git push
+   44  history
+   45  history > h1.txt
